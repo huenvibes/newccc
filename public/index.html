@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1e8" />
+    <title>newccc | Alloy workspace</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f1e8;
+        color: #17211d;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: #f4f1e8;
+      }
+
+      main {
+        width: min(1120px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 28px 0 48px;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        border-bottom: 1px solid #c7c5ba;
+        padding-bottom: 20px;
+      }
+
+      .brand {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+      }
+
+      .status {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .status::before {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #167052;
+        content: "";
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.7fr);
+        gap: clamp(40px, 8vw, 112px);
+        align-items: end;
+        min-height: 520px;
+        padding: 64px 0;
+      }
+
+      .eyebrow {
+        margin: 0 0 24px;
+        color: #7a3e20;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: 760px;
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(3.6rem, 9vw, 7.8rem);
+        font-weight: 400;
+        letter-spacing: -0.065em;
+        line-height: 0.87;
+      }
+
+      .intro {
+        margin: 28px 0 0;
+        max-width: 600px;
+        color: #48524d;
+        font-size: clamp(1rem, 2vw, 1.2rem);
+        line-height: 1.65;
+      }
+
+      .note {
+        border-top: 3px solid #17211d;
+        padding-top: 20px;
+      }
+
+      .note p {
+        margin: 0;
+        color: #48524d;
+        line-height: 1.6;
+      }
+
+      .note strong {
+        display: block;
+        margin-bottom: 10px;
+        color: #17211d;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 1.45rem;
+      }
+
+      .details {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        border: 1px solid #c7c5ba;
+        background: #ebe6d9;
+      }
+
+      .detail {
+        min-height: 140px;
+        padding: 24px;
+      }
+
+      .detail + .detail {
+        border-left: 1px solid #c7c5ba;
+      }
+
+      .detail span {
+        display: block;
+        margin-bottom: 24px;
+        color: #7a3e20;
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .detail strong {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 1.3rem;
+        font-weight: 400;
+      }
+
+      @media (max-width: 720px) {
+        main {
+          width: min(100% - 28px, 1120px);
+          padding-top: 20px;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 56px;
+          min-height: auto;
+          padding: 72px 0 56px;
+        }
+
+        h1 {
+          font-size: clamp(3.5rem, 19vw, 5.6rem);
+        }
+
+        .details {
+          grid-template-columns: 1fr;
+        }
+
+        .detail {
+          min-height: 112px;
+        }
+
+        .detail + .detail {
+          border-top: 1px solid #c7c5ba;
+          border-left: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav aria-label="Workspace status">
+        <div class="brand">newccc</div>
+        <div class="status">Alloy ready</div>
+      </nav>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">A clean starting point</p>
+          <h1>Ready to build something real.</h1>
+          <p class="intro">
+            This workspace now runs as a focused, containerized development environment. The
+            foundation is intentionally small so the next idea has room to take shape.
+          </p>
+        </div>
+        <aside class="note">
+          <strong>The canvas is open.</strong>
+          <p>Docker handles the runtime. Alloy handles the session. The code stays simple and close at hand.</p>
+        </aside>
+      </section>
+
+      <section class="details" aria-label="Environment details">
+        <div class="detail">
+          <span>Runtime</span>
+          <strong>Node.js 22</strong>
+        </div>
+        <div class="detail">
+          <span>Frontend</span>
+          <strong>Port 3000</strong>
+        </div>
+        <div class="detail">
+          <span>Health</span>
+          <strong>Online</strong>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
